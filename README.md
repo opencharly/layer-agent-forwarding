@@ -52,7 +52,7 @@ or `forward_ssh_agent false`, or per box in `charly.yml`.
 
 - `charly.yml` — the `agent-forwarding:` candy entity (composition, `plan:`
   checks) and the embedded `agent-forwarding-skill:` skill entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
